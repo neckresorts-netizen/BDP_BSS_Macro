@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "releases": [
+    {
+      "version": "1.1.1",
+      "channel": "stable",
+      "installer_url": "",
+      "sha256": "",
+      "history_only": true,
+      "notes": "BDP Macro V1.1.1. Historical release retained for version history. This predates the installer-based updater and cannot be installed from Version Manager."
+    },
+    {
+      "version": "1.1.0",
+      "channel": "stable",
+      "installer_url": "",
+      "sha256": "",
+      "history_only": true,
+      "notes": "BDP Macro V1.1.0 [Alignment]. Historical release retained for version history. This predates the installer-based updater and cannot be installed from Version Manager."
+    },
+    {
+      "version": "1.0.7",
+      "channel": "stable",
+      "installer_url": "",
+      "sha256": "",
+      "history_only": true,
+      "notes": "BDP Macro V1.0.7. Historical release retained for version history. This predates the installer-based updater and cannot be installed from Version Manager."
+    },
+    {
+      "version": "1.0.6",
+      "channel": "stable",
+      "installer_url": "",
+      "sha256": "",
+      "history_only": true,
+      "notes": "BDP Macro V1.0.6. Historical release retained for version history. This predates the installer-based updater and cannot be installed from Version Manager."
+    },
+    {
+      "version": "1.0.5",
+      "channel": "stable",
+      "installer_url": "",
+      "sha256": "",
+      "history_only": true,
+      "notes": "BDPM V1.0.5 Major Bug Fix. Historical release retained for version history. This predates the installer-based updater and cannot be installed from Version Manager."
+    },
+    {
+      "version": "1.0.4",
+      "channel": "stable",
+      "installer_url": "",
+      "sha256": "",
+      "history_only": true,
+      "notes": "BDPM V1.0.4 Feature/Bug Fixes. Historical release retained for version history. This predates the installer-based updater and cannot be installed from Version Manager."
+    },
+    {
+      "version": "1.0.3",
+      "channel": "stable",
+      "installer_url": "",
+      "sha256": "",
+      "history_only": true,
+      "notes": "BDP Macro V1.0.3 Hotfix & Features. Historical release retained for version history. This predates the installer-based updater and cannot be installed from Version Manager."
+    },
+    {
+      "version": "1.0.1",
+      "channel": "stable",
+      "installer_url": "",
+      "sha256": "",
+      "history_only": true,
+      "notes": "BDP Macro V1.0.1. Historical release retained for version history. This predates the installer-based updater and cannot be installed from Version Manager."
+    },
+    {
+      "version": "1.0.0",
+      "channel": "stable",
+      "installer_url": "",
+      "sha256": "",
+      "history_only": true,
+      "notes": "BDPM V0.1 03/01/26. Historical release retained for version history. This predates the installer-based updater and cannot be installed from Version Manager."
+    }
+  ]
+}
