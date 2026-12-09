@@ -72,6 +72,13 @@
       "sha256": "",
       "history_only": true,
       "notes": "BDPM V0.1 03/01/26. Historical release retained for version history. This predates the installer-based updater and cannot be installed from Version Manager."
+    },
+    {
+      "version": "1.5.0-Beta.1",
+      "channel": "beta",
+      "installer_url": "https://github.com/neckresorts-netizen/BDP_BSS_Macro/releases/download/v1.5.0-Beta.1/BDP-BSS-Macro-Setup-1.5.0-Beta.1.exe",
+      "sha256": "ac949c88da91c49040b19f37ba338e525a81650764b12aef6f6c81e7fc5b708c",
+      "notes": "BETA: May contain bugs, unfinished features, or unexpected behaviour."
     }
   ]
 }
